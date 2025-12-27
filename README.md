@@ -6,16 +6,17 @@
 >
 > **购买地址：** [https://lckfb.com/project/detail/lckfb-skystar-fdb]( https://lckfb.com/project/detail/lckfb-skystar-fdb)
 >
-> **硬件全开源地址：** [https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban](https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban)
->
 > **在线文档资料地址：** https://wiki.lckfb.com/zh-hans/fdb/introduction.html
+>
+> **硬件全开源地址：** [https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban](https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban)
+
 
 # 天空星·筑基学习板 仓库说明
 
 | 文件夹目录                                 | 资源类型         | 适用人群                                 | 内容详细说明                                                 |
 | :----------------------------------------- | :--------------- | :--------------------------------------- | :----------------------------------------------------------- |
 | 📂 **[0_example](./0_example)**             | **功能性例程**   | 有基础的用户，至少会安装环境及编译下载。 | 包含各外设独立测试工程。**工程兼容性：** 尽量一个工程同时支持 Keil MDK、VS Code+EIDE、CLion。提供单个工程的压缩包及预编译固件（暂定）。 |
-| 📂 **[1_tutorial-code](./1_tutorial-code)** | **教程配套代码** | 初学者或想查缺补漏的用户                 | 严格对应教学文档的实验代码。*注：**目前教程处于起步阶段，初学者建议关注后续更新。***请配合该wiki页面使用:[https://wiki.lckfb.com/zh-hans/fdb/](https://wiki.lckfb.com/zh-hans/fdb/) |
+| 📂 **[1_tutorial-code](./1_tutorial-code)** | **教程配套代码** | 初学者或想查缺补漏的用户                 | 严格对应教学文档的实验代码。*注： **目前教程处于起步阶段，初学者建议关注后续更新。** 请配合该wiki页面使用:[https://wiki.lckfb.com/zh-hans/fdb/](https://wiki.lckfb.com/zh-hans/fdb/) |
 | 📂 **[99_docs](./99_docs)**                 | **技术文档**     | 全体用户                                 | 存放图片，部分数据手册，说明文档等。                         |
 
 ---
