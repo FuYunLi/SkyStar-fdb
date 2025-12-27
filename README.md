@@ -1,20 +1,24 @@
 ![实物图](./99_docs/images/introduction_20251225_211458.png)
 
-**购买地址：** [https://lckfb.com/project/detail/lckfb-skystar-fdb]( https://lckfb.com/project/detail/lckfb-skystar-fdb)
-
-**硬件全开源地址：** [https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban](https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban)
-
-**在线文档资料地址：** https://wiki.lckfb.com/zh-hans/fdb/introduction.html
-
-------
 
 
+> [!note]
+>
+> **购买地址：** [https://lckfb.com/project/detail/lckfb-skystar-fdb]( https://lckfb.com/project/detail/lckfb-skystar-fdb)
+>
+> **硬件全开源地址：** [https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban](https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban)
+>
+> **在线文档资料地址：** https://wiki.lckfb.com/zh-hans/fdb/introduction.html
 
 # 天空星·筑基学习板 仓库说明
 
-* 【[0_example](./0_example) 】文件夹内是例程，用户可以自行烧录程序进行功能测试，工程需要以外设来进行区分，没有标号，主要给有基础的用户参考使用。**尽量**做到每个工程能同时支持**KEIL MDK**，**VS Code+EIDE**，**CLion** ，同时会提供各个工程的压缩包及至少一个编译好的固件供大家直接烧录使用(暂定，若太费时间后续有可能放弃)。
-* 【[1_tutorial-code](./1_tutorial-code) 】文件夹内是和教程配套的例程，主要让初学者用来学习，【刚开始，所以本板子目前还不适合初学者】。
-* 【[99_docs](./99_docs) 】文件夹内主要放部分文档和图片。
+| 文件夹目录                                 | 资源类型         | 适用人群                                 | 内容详细说明                                                 |
+| :----------------------------------------- | :--------------- | :--------------------------------------- | :----------------------------------------------------------- |
+| 📂 **[0_example](./0_example)**             | **功能性例程**   | 有基础的用户，至少会安装环境及编译下载。 | 包含各外设独立测试工程。**工程兼容性：** 尽量一个工程同时支持 Keil MDK、VS Code+EIDE、CLion。提供单个工程的压缩包及预编译固件（暂定）。 |
+| 📂 **[1_tutorial-code](./1_tutorial-code)** | **教程配套代码** | 初学者或想查缺补漏的用户                 | 严格对应教学文档的实验代码。*注：**目前教程处于起步阶段，初学者建议关注后续更新。***请配合该wiki页面使用:[https://wiki.lckfb.com/zh-hans/fdb/](https://wiki.lckfb.com/zh-hans/fdb/) |
+| 📂 **[99_docs](./99_docs)**                 | **技术文档**     | 全体用户                                 | 存放图片，部分数据手册，说明文档等。                         |
+
+---
 
 
 
