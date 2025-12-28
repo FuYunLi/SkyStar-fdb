@@ -1,0 +1,42 @@
+[
+ {
+  "name": "RT_VSNPRINTF_FULL",
+  "path": "/packages/system/enhanced-kservice/rt_vsnprintf_full",
+  "ver": "latest"
+ },
+ {
+  "name": "AHT10",
+  "path": "/packages/peripherals/sensors/aht10",
+  "ver": "latest"
+ },
+ {
+  "name": "AP3216C",
+  "path": "/packages/peripherals/sensors/ap3216c",
+  "ver": "latest"
+ },
+ {
+  "name": "DHTXX",
+  "path": "/packages/peripherals/sensors/dhtxx",
+  "ver": "latest"
+ },
+ {
+  "name": "AT24CXX",
+  "path": "/packages/peripherals/at24cxx",
+  "ver": "latest"
+ },
+ {
+  "name": "BEEP",
+  "path": "/packages/peripherals/beep",
+  "ver": "v1.1.0"
+ },
+ {
+  "name": "X9555",
+  "path": "/packages/peripherals/x9555",
+  "ver": "latest"
+ },
+ {
+  "name": "MULTIBUTTON",
+  "path": "/packages/misc/MultiButton",
+  "ver": "v1.2.1"
+ }
+]

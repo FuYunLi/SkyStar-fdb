@@ -1,0 +1,12 @@
+# -*- coding: utf-8 -*-
+
+from building import *
+
+cwd     = GetCurrentDir()
+src     = ['icm42688.c']
+path    = [cwd]
+
+
+group = DefineGroup('icm42688', src, depend = ['PKG_USING_AHT10'], CPPPATH = path)
+
+Return('group')

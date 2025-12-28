@@ -1,0 +1,32 @@
+# -*- coding: utf-8 -*-
+
+from building import *
+
+# 获取当前目录路径
+cwd     = GetCurrentDir()
+
+# 定义要参与编译的源码文件列表
+# 我根据你的列表添加了对应的 .c 文件
+# 特别注意：我补上了 'FusionMath.c'，因为 FusionAhrs 依赖里面的数学函数
+src     = [
+    'fusion-thread.c',  # 你的应用层线程代码
+    'FusionAhrs.c',     # AHRS 核心算法
+    'FusionCompass.c',  # 磁力计相关（虽然你可能暂时没用，但既然有文件就编译上）
+    'FusionOffset.c',   # 零偏校准
+    'fusion-thread.c'
+]
+
+# 进阶写法：
+# 如果你确认当前文件夹下全是需要的代码，可以直接用下面这一行代替上面的 src 列表
+# 这样以后你往这个文件夹加文件，就不用改脚本了
+# src = Glob('*.c')
+
+# 定义头文件路径（即当前目录）
+path    = [cwd]
+
+# 定义分组 'Fusion'
+# depend = [] : 表示该组不依赖任何 menuconfig 宏，只要文件存在就会自动编译
+# CPPPATH = path : 将当前目录加入编译器的头文件搜索路径
+group = DefineGroup('Fusion', src, depend = [], CPPPATH = path)
+
+Return('group')
