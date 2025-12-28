@@ -37,4 +37,9 @@
 # !Device/ST/STM32F4xx/Source/Templates/iar/
 
 # 保留 core_cm4.h 文件
-!Device/Include/core_cm4.h
+!Include/core_cm4.h
+
+# 保留所有头文件，避免后续其他工程出问题
+!Include/*.h
+
+

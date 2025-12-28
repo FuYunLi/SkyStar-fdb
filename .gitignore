@@ -4,9 +4,11 @@
 *.scvd
 *.axf
 *.hex
+*.elf
+*.bin
 *.htm
 *.lnp
 *.map
 *.dep
-2_formal/1_example-mdk-eide-uart1-printf-project/MDK-ARM/project.uvguix.lckfb
 *.yzh
+*.lckfb

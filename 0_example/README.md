@@ -1,8 +1,102 @@
-# 例程说明
+# 一 本页例程说明
 
-| 类别               | 备注(点击可进入对应目录)                            | 工程名(点击即可下载到本地)                                   | 编译好的固件（点击即可下载到本地）                           |
-| ------------------ | --------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| **[UART](./UART)** | [uart1-printf-project](./UART/uart1-printf-project) | [uart1-printf-project.zip](https://gitee.com/lcsc/fdb/releases/download/attachment-20251227/uart1-printf-project.zip) | [uart1-printf-projec.hex](https://gitee.com/lcsc/fdb/releases/download/attachment-20251227/uart1-printf-projec.hex) |
-|                    |                                                     |                                                              |                                                              |
-|                    |                                                     |                                                              |                                                              |
+> [!tip]
+>
+> 如果功能简单就按照芯片外设区分，如果稍微有点难度就按照板载外设来分，预计各个IIC设备要单独做例程。
 
+| 类别               | 具体工程名及备注(点击可进入对应目录)                         | 工程压缩包(点击可下载到本地)                                 | 编译好的固件（点击可下载到本地）                             |
+| ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| **[UART](./UART)** | [uart1-printf-project](./UART/uart1-printf-project)<br />本工程编译并下载至天空星后，在排针调试口那里的串口1会持续发送串口数据，同时天空星TYPE-C口旁边的绿色LED灯会持续闪烁。 | [uart1-printf-project.zip](https://gitee.com/lcsc/fdb/releases/download/attachment-20251227/uart1-printf-project.zip) | [uart1-printf-projec.hex](https://gitee.com/lcsc/fdb/releases/download/attachment-20251227/uart1-printf-projec.hex) |
+|                    |                                                              |                                                              |                                                              |
+|                    |                                                              |                                                              |                                                              |
+
+
+
+
+
+# 二 例程使用说明
+
+> [!NOTE]
+>
+> 以[uart1-printf-project](./UART/uart1-printf-project)工程为演示案例进行下述操作。
+
+## 2.1 获取工程文件并进行编译（三选一）
+
+> [!TIP]
+>
+> **这里提供的三种方式，不是要你每个都下载一遍，选择你喜欢的方式，其中一个即可，如果是初学者，那我建议你直接下载工程的压缩包(2.1.3小节所述)就行。**
+>
+> 一定要注意不要有中文路径，否则可能会出现奇奇怪怪的问题。
+
+### 2.1.1 用GIT命令获取整个仓库，然后找到对应的例程目录
+
+```shell
+git clone https://gitee.com/lcsc/fdb.git
+```
+
+![下载仓库](../99_docs/images/2025-12-27_17-38-03.png)
+
+### 2.1.2 直接下载整个仓库，然后找到对应的例程目录
+
+![下载仓库](../99_docs/images/2025-12-27_17-33-33.png)
+
+![下载仓库](../99_docs/images/1766828173143.png)
+
+### 2.1.3  点击上面的【本页例程说明】下载对应工程的压缩包
+
+> [!tip]
+>
+> 下载到本地后记得解压
+
+【TODO】放更新后的图片
+
+
+
+
+
+## 2.2 编译下载
+
+> [!warning]
+>
+> 进行该步的前提是你已经正确安装好软件并配置好了相关编译工具。
+
+### 2.2.1 KEIL MDK
+
+1. 找到对应例程的文件夹，这里我们就去找`0_example\UART\uart1-printf-project`文件夹。
+2. 进入`MDK-ARM`目录，双击`project.uvprojx`唤醒KEIL MDK来打开工程。
+3. 进行全编译，确认可以正常编译后，用立创·DAPLink仿真器把刚编译好的固件下载到天空星开发板上面。要提前确定此时你的调试器已经正常连接至天空星和电脑，进入debug页面查看是否正常。
+
+【动图演示】：
+
+![下载仓库](../99_docs/images/20251228094239_rec_.gif)
+
+### 2.2.2 VS Code + EIDE
+
+1. 找到对应例程的文件夹，这里我们就去找`0_example\UART\uart1-printf-project`文件夹。
+2. 双击`EIDE-Project.code-workspace`(可能以后会改成对应的工程名，记得是code-workspace后缀就行了)唤醒**VSCODE+EIDE**插件来打开工程。记得要选择信任该文件夹才能加载EIDE插件。
+3. 进行编译，根据你自己所连接的调试器选择对应下载工具，然后点击下载。
+
+【动图演示】：
+
+
+
+### 2.2.3 CLion
+
+1. 找到对应例程的文件夹，这里我们就去找`0_example\UART\uart1-printf-project`文件夹。
+2. 进入`MDK-ARM`目录，双击`project.uvprojx`唤醒KEIL MDK来打开工程。
+
+【动图演示】：
+
+
+
+### 2.2.4 通过立创DAPLink仿真器模拟出来的U盘直接烧录固件
+
+> [!TIP]
+>
+> 该项【不需要你自行编译】，直接下载仓库中编译好的固件即可。立创DAPLink就是为了天空星筑基学习板而推出的，所以其固件内部有天空星STM32F4系列的下载算法，只需要拖动**hex**或者**bin**文件到立创DAPLink虚拟 出来的U盘即可下载到天空星里面。
+
+
+
+
+
+## 2.3 查看效果
