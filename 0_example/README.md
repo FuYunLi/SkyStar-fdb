@@ -4,11 +4,12 @@
 >
 > 如果功能简单就按照芯片外设区分，如果稍微有点难度就按照板载外设来分，预计各个IIC设备要单独做例程。
 
-| 类别               | 具体工程名及备注(点击可进入对应目录)                         | 工程压缩包(点击可下载到本地)                                 | 编译好的固件（点击可下载到本地）                             |
-| ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| **[UART](./UART)** | [uart1-printf-project](./UART/uart1-printf-project)<br />本工程编译并下载至天空星后，在排针调试口那里的串口1会持续发送串口数据，同时天空星TYPE-C口旁边的绿色LED灯会持续闪烁。 | [uart1-printf-project.zip](https://gitee.com/lcsc/fdb/releases/download/attachment-20251227/uart1-printf-project.zip) | [uart1-printf-projec.hex](https://gitee.com/lcsc/fdb/releases/download/attachment-20251227/uart1-printf-projec.hex) |
-|                    |                                                              |                                                              |                                                              |
-|                    |                                                              |                                                              |                                                              |
+| 类别                     | 具体工程名及备注(点击可进入对应目录)                         | 工程压缩包(点击可下载到本地)                                 | 编译好的固件（点击可下载到本地）                             |
+| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| **[Factory](./Factory)** | [Factory](./Factory)<br />本工程是天空星筑基学习板的出厂测试例程，能驱动学习板上几乎所有外设，以RT-Thread-5.1.0为基础制作，建议初学者直接下载右边的工程压缩包，使用KEIL-MDK来编译下载，因主要是临时测试用的，所以代码组织方式比较乱，仅供测试使用。 | [fdb-Factory-test.zip](https://gitee.com/lcsc/fdb/releases/download/attachment-20251228/fdb-Factory-test.zip) | keil armv5 -O2优化 编译出来的:[lckfb-fdb-factory.bin](https://gitee.com/lcsc/fdb/releases/download/attachment-20251228/lckfb-fdb-factory.bin)<br /><br />CLion用arm-none-eabi-gcc的O3编译出来的:[rtthread.bin](https://gitee.com/lcsc/fdb/releases/download/attachment-20251228/rtthread.bin) |
+| **[UART](./UART)**       | [uart1-printf-project](./UART/uart1-printf-project)<br />本工程编译并下载至天空星后，在排针调试口那里的串口1会持续发送串口数据，同时天空星TYPE-C口旁边的绿色LED灯会持续闪烁。 | [uart1-printf-project.zip](https://gitee.com/lcsc/fdb/releases/download/attachment-20251227/uart1-printf-project.zip) | [uart1-printf-projec.hex](https://gitee.com/lcsc/fdb/releases/download/attachment-20251227/uart1-printf-projec.hex) |
+|                          |                                                              |                                                              |                                                              |
+|                          |                                                              |                                                              |                                                              |
 
 
 
