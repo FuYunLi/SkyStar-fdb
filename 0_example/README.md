@@ -48,11 +48,13 @@ git clone https://gitee.com/lcsc/fdb.git
 >
 > 下载到本地后记得解压
 
-【TODO】放更新后的图片
+链接：[https://gitee.com/lcsc/fdb/tree/master/0_example](https://gitee.com/lcsc/fdb/tree/master/0_example)
+
+![](../99_docs/images/2025-12-28_11-36-10.png)
 
 
 
-
+这个下载下来的就是单独的工程，避免因为git管理等造成的文件缺失。
 
 ## 2.2 编译下载
 
@@ -74,20 +76,22 @@ git clone https://gitee.com/lcsc/fdb.git
 
 1. 找到对应例程的文件夹，这里我们就去找`0_example\UART\uart1-printf-project`文件夹。
 2. 双击`EIDE-Project.code-workspace`(可能以后会改成对应的工程名，记得是code-workspace后缀就行了)唤醒**VSCODE+EIDE**插件来打开工程。记得要选择信任该文件夹才能加载EIDE插件。
-3. 进行编译，根据你自己所连接的调试器选择对应下载工具，然后点击下载。
+3. 进行编译(build)，根据你自己所连接的调试器选择对应下载工具，然后点击下载。这里演示了用`probe-rs`和openocd的下载过程.
 
 【动图演示】：
 
-
+![](../99_docs/images/20251228110151_rec_.gif)
 
 ### 2.2.3 CLion
 
 1. 找到对应例程的文件夹，这里我们就去找`0_example\UART\uart1-printf-project`文件夹。
-2. 进入`MDK-ARM`目录，双击`project.uvprojx`唤醒KEIL MDK来打开工程。
+2. 右键选择 `Open Folder as CLion Project` 用**CLion**打开工程。
+3. 选择CMake配置文件，将编译器设置为ARM编译器，在配置中添加**OpenOcd 下载并运行**的选项(先找到当前编译固件的文件夹路径然后再添加)，面板文件用工程自带的`lckfb-skystar.cfg`，默认是用DAPLink仿真器来下载的，你也可以修改这个cfg文件后用stlink或者jlink来进行下载。
+4. 点击构建并进行下载。
 
 【动图演示】：
 
-
+![](../99_docs/images/20251228112611_rec_.gif)
 
 ### 2.2.4 通过立创DAPLink仿真器模拟出来的U盘直接烧录固件
 
@@ -95,8 +99,25 @@ git clone https://gitee.com/lcsc/fdb.git
 >
 > 该项【不需要你自行编译】，直接下载仓库中编译好的固件即可。立创DAPLink就是为了天空星筑基学习板而推出的，所以其固件内部有天空星STM32F4系列的下载算法，只需要拖动**hex**或者**bin**文件到立创DAPLink虚拟 出来的U盘即可下载到天空星里面。
 
+![](../99_docs/images/2025-12-28_11-41-15.png)
 
+
+
+1. 提前将天空星和立创DAPLink仿真器接好，连接至电脑，此时会出现一个名为`LC DAPLINK`的虚拟U盘。
+
+2. 将这个hex文件下载至本地电脑后，复制到`LC DAPLINK`这个虚拟U盘中。
+3. 速度会比较慢，请耐心等待，下载成功后，DAPLink的虚拟U盘会弹出然后重新在`此电脑`中显示出来。
+
+![](../99_docs/images/20251228114553_rec_.gif)
 
 
 
 ## 2.3 查看效果
+
+本文档举例用的工程为 `uart1-printf-project`，按照2.2章节 **编译下载** 成功把程序下载到天空星之后，板载的LED绿灯会持续闪烁，从串口1（115200波特率）也能看到正常持续发送数据，如下图所示：
+
+> [!warning]
+>
+> 其他工程请以对应工程说明为准，本页只对 `uart1-printf-project`举例说明。
+
+![](../99_docs/images/2025-12-28_11-52-34.png)
