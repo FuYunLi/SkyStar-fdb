@@ -1,20 +1,24 @@
 ![实物图](./99_docs/images/introduction_20251225_211458.png)
 
+# 🛠️ 天空星·筑基学习板 | 资源导航
+
+| 📦 硬件资源               | 🔗 传送门                                                     | 📝 说明                           |
+| :----------------------- | :----------------------------------------------------------- | :------------------------------- |
+| **🚀 天空星·筑基学习板**  | [**点击购买**](https://lckfb.com/project/detail/lckfb-skystar-fdb?param=baseInfo) | 天空星·筑基学习板，官方正品      |
+| **🖥️ 2.0寸屏幕扩展板**    | [**点击购买**](https://item.szlcsc.com/56199684.html)        | 2.0寸屏幕扩展板，SPI接口，带触摸 |
+| **🔌 立创·DAPLink仿真器** | [**点击购买**](https://item.szlcsc.com/56199685.html)        | 配套 DAPLink，下载调试学习用     |
+
+<br />
+
+| 📚 软件与文档     | 🔗 传送门                                                     | 📝 说明                           |
+| :--------------- | :----------------------------------------------------------- | :------------------------------- |
+| **📖 在线文档**   | [**Wiki 教程**](https://wiki.lckfb.com/zh-hans/fdb/introduction.html) | 入门教程(**还不全，等待更新**)   |
+| **💻 代码仓库**   | [**Gitee 源码**](https://gitee.com/lcsc/fdb)                 | 配套例程(**还不全，等待更新**)   |
+| **⚙️ 硬件全开源** | [**OSHWHub**](https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban) | **原理图** 和 **PCB** 【全开源】 |
+
+​    
 
 
-> [!note]
->
-> **天空星·筑基学习板购买地址：** [https://lckfb.com/project/detail/lckfb-skystar-fdb]( https://lckfb.com/project/detail/lckfb-skystar-fdb)
->
-> **配套2.0寸屏幕扩展板购买地址：**[https://item.szlcsc.com/56199684.html](https://item.szlcsc.com/56199684.html)
->
-> **配套DAPLink仿真器器购买地址：**[https://item.szlcsc.com/56199685.html](https://item.szlcsc.com/56199685.html)
->
-> **在线文档资料地址：** https://wiki.lckfb.com/zh-hans/fdb/introduction.html
->
-> **代码仓库地址:**  [https://gitee.com/lcsc/fdb](https://gitee.com/lcsc/fdb)
->
-> **硬件全开源地址：** [https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban](https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban)
 
 
 # 天空星·筑基学习板 仓库说明
