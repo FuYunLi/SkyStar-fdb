@@ -4,9 +4,15 @@
 
 > [!note]
 >
-> **购买地址：** [https://lckfb.com/project/detail/lckfb-skystar-fdb]( https://lckfb.com/project/detail/lckfb-skystar-fdb)
+> **天空星·筑基学习板购买地址：** [https://lckfb.com/project/detail/lckfb-skystar-fdb]( https://lckfb.com/project/detail/lckfb-skystar-fdb)
+>
+> **配套2.0寸屏幕扩展板购买地址：**[https://item.szlcsc.com/56199684.html](https://item.szlcsc.com/56199684.html)
+>
+> **配套DAPLink仿真器器购买地址：**[https://item.szlcsc.com/56199685.html](https://item.szlcsc.com/56199685.html)
 >
 > **在线文档资料地址：** https://wiki.lckfb.com/zh-hans/fdb/introduction.html
+>
+> **代码仓库地址:**  [https://gitee.com/lcsc/fdb](https://gitee.com/lcsc/fdb)
 >
 > **硬件全开源地址：** [https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban](https://oshwhub.com/li-chuang-kai-fa-ban/tian-kong-xing-zhu-ji-xue-xi-ban)
 
