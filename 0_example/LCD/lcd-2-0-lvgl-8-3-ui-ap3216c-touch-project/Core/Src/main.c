@@ -196,6 +196,8 @@ int main(void)
 	lv_port_disp_init();
   lv_port_indev_init();
 
+	ap3216c_device_init(&soft_i2c_bus2);
+
   ui_test_init();
 
   uint32_t last_sensor_tick = 0;
