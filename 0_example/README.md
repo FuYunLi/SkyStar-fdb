@@ -22,7 +22,7 @@
 
 # 二 例程使用说明
 
-> [!NOTE]
+> [!NOTE] 
 >
 > 以[uart1-printf-project](./UART/uart1-printf-project)工程为演示案例进行下述操作。
 
