@@ -1,0 +1,45 @@
+name: Build firmware
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    tags:
+      - "v*"
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install ARM GCC toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build gcc-arm-none-eabi binutils-arm-none-eabi
+
+      - name: Build all example firmware
+        shell: pwsh
+        run: ./0_example/tools/build_all_examples.ps1 -Preset Release
+
+      - name: Upload firmware artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: firmware-Release
+          path: 0_example/artifacts/firmware/Release
+
+      - name: Upload release assets
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            0_example/artifacts/firmware/firmware-Release.zip
+            0_example/artifacts/firmware/Release/**/*.hex
+            0_example/artifacts/firmware/Release/**/*.bin
+            0_example/artifacts/firmware/Release/**/*.elf
+            0_example/artifacts/firmware/Release/**/*.map

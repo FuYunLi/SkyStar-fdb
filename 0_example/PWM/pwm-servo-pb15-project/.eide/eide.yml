@@ -67,6 +67,8 @@ targets:
     excludeList:
       - ../BSP/retarget.c
       - <virtual_root>/BSP/flex_log.c
+    settings:
+      debugger: cortex-debug
     toolchain: GCC
     toolchainConfigMap:
       GCC:

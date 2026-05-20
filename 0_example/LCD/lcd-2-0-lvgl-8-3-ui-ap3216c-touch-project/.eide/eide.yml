@@ -131,6 +131,8 @@ targets:
       - ../BSP/retarget.c
       - <virtual_root>/BSP/flex_log.c
       - <virtual_root>/LVGL_app
+    settings:
+      debugger: cortex-debug
     toolchain: GCC
     toolchainConfigMap:
       GCC:

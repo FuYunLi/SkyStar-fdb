@@ -285,6 +285,9 @@ target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
     ${CMAKE_CURRENT_SOURCE_DIR}/BSP/soft_i2c
     ${CMAKE_CURRENT_SOURCE_DIR}/BSP/touch
+    ${CMAKE_CURRENT_SOURCE_DIR}/LIB/LVGL-8.3
+    ${CMAKE_CURRENT_SOURCE_DIR}/LIB/LVGL-8.3/src
+    ${CMAKE_CURRENT_SOURCE_DIR}/LIB/LVGL-8.3/src/hal
 )
 
 # Add project symbols (macros)
@@ -300,4 +303,3 @@ target_link_libraries(${CMAKE_PROJECT_NAME}
 
     # Add user defined libraries
 )
-
